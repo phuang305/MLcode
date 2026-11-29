@@ -1,0 +1,4 @@
+algorithm,silhouette,davies_bouldin,calinski_harabasz,ARI vs Location,NMI vs Location,ARI vs RainTomorrow,NMI vs RainTomorrow
+K-means,0.179,1.885,3622.667,0.007,0.046,0.003,0.039
+Ward hierarchical,0.125,2.203,2230.93,0.006,0.044,-0.05,0.075
+Gaussian mixture,0.126,2.556,1881.837,0.002,0.013,0.175,0.095
