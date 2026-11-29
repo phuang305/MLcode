@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# Local backups / scratch files
+*.bak
+*.orig
+*.tmp
+_*.ps1
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
