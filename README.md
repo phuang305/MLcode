@@ -43,7 +43,9 @@ jupyter lab project_01_TaskA.ipynb     # Kernel -> Restart & Run All
 ```
 
 * 把 `weatherAUS.csv` 放在 `data/` 下；notebook 先找 `data/`，找不到再找 `../data/`。
-* 全流程约 9 分钟（t-SNE 与交叉验证占大头），所有随机种子固定为 `RANDOM_STATE = 42`。
+* 标签口径：`RainToday` / `RainTomorrow` 为 `Yes` 当且仅当对应 24h `Rainfall > 1.0 mm`；恰好 1.0 mm 记为 `No`（1.1 mm 起为 `Yes`）。
+* 全流程约 9–12 分钟（4 线程，t-SNE 与交叉验证占大头），所有随机种子固定为 `RANDOM_STATE = 42`。
+* 在 16 线程机器上建议先限制线程数：Linux/macOS `export OMP_NUM_THREADS=4`，PowerShell `$env:OMP_NUM_THREADS=4`（t-SNE 在默认线程数下会严重超订，单次可能从约 1 分钟退化到小时级）。
 * 监督学习部分的预处理全部封在 `Pipeline` 内、只在训练折上 `fit`，不存在信息泄漏。
 * 运行后 `figures/` 与 `requirements_01_TaskA.txt` 会被重新生成。
 

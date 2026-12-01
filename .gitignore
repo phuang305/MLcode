@@ -17,3 +17,6 @@ _*.ps1
 Thumbs.db
 .vscode/
 *.swp
+
+# Windows / NTFS metadata sidecars
+*Zone.Identifier*
